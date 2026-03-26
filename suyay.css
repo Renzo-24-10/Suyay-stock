@@ -1,0 +1,104 @@
+body{
+    background-color: #F8F6F0;
+}
+#cabeza{
+    text-align: center;
+}
+#cabeza h1{
+    font-size: 60px;
+    letter-spacing: 3px;
+    color: #333333;
+    margin: 0 0 30px;
+}
+i{
+    margin-right: 10px;
+}
+#buscar{
+    text-align: center;
+}
+#caja3{
+    display: flex;
+    margin: 20px 15px 0 0;
+    justify-content: space-between;
+}
+#eli{
+    font-size: 18px;
+    width: 100px;
+    padding: 2px;
+    background-color: #333333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+#eli:hover{
+    background-color: #555555;
+}
+#elimi{
+    text-align: center;
+}
+#caja1{
+    display: flex;
+    justify-content: space-around;
+}
+#ingresar{
+    text-align: center;
+}
+#sacar{
+    text-align: center;
+}
+input{
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #999;
+}
+button{
+    font-size: 18px;
+    width: 150px;
+    padding: 8px;
+    background-color: #333333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+button:hover{
+    background-color: #555555;
+}
+p{
+    font-size: 20px;
+} 
+#respuestas{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.talla{
+    border: 1px solid;
+    width: 400px;
+    height: 300px;
+    background-color: #D4AF37;
+    box-shadow: 2px 2px 8px rgb(0,0,0,0.2);
+    color: white;
+}
+.talla ul{
+    word-break: break-word;
+    max-height: 200px;
+    overflow-y: auto;
+    
+}
+.talla li{
+    margin-bottom: 5px;
+    font-size: 20px;
+}
+h2{
+    text-align: center;
+    font-size: 30px;
+    background-color: #333333;
+    margin: 0;
+    padding: 10px;
+}
+#pie{
+    margin-top: 30px;
+    text-align: center;
+}

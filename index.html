@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suyay Stock</title>
+    <link rel="stylesheet" href="suyay.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div id="primero">
+        <div id="cabeza">
+            <div id="caja3">
+                <div id="mini0">
+                    <i class="fa-solid fa-magnifying-glass"> </i><input placeholder="Buscar ropa" id="buscar" type="text" oninput="filtrar()">
+                </div>
+                <div id="mini">
+                    <button id="eli" onclick="eliminar()">Sacar</button><input placeholder="Eliminar del stock" type="text" id="elimi">
+                </div>
+            </div>
+            <h1>Suyay Stock</h1>
+        </div>
+        <div id="cuerpo">
+            <div id="caja1">
+                <div id="ingresar">
+                    <p>Ingresar la prenda al Stock: <input type="text" id="ropa"></p>
+                    <button onclick="agregarstock()">Ingresar</button>
+                </div>
+                <div id="sacar">
+                    <p>Ingresa la prenda vendida: <input type="text" id="vendi"></p>
+                    <button onclick="vender()">Eliminar</button>
+                    <p id="no"></p>
+                </div>
+            </div>
+
+            <div id="respuestas">
+                <div class="talla">
+                    <h2>Stock completo</h2>
+                    <ul id="stock"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas XS</h2>
+                    <ul id="xs"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas S</h2>
+                    <ul id="s"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas M</h2>
+                    <ul id="m"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas L</h2>
+                    <ul id="l"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas XL</h2>
+                    <ul id="xl"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas XXL</h2>
+                    <ul id="xxl"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Tallas XXXL</h2>
+                    <ul id="xxxl"></ul>
+                </div>
+                <div class="talla">
+                    <h2>Prendas vendidas en el mes</h2>
+                    <ul id="vendio"></ul>
+                </div>
+            </div>
+        </div>
+
+        <div id="pie">
+            <button onclick="reiniciar()">Limpiar todo</button>
+        </div>
+        <div></div>
+        <div></div>
+    </div>
+    <script src="suyaystock.js"></script>
+</body>
+</html>
